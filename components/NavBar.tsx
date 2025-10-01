@@ -29,8 +29,8 @@ export default function NavBar() {
             <option value="en">EN</option>
             <option value="ja">日本語</option>
           </select>
-          <Link href="/(app)/dashboard" className="hidden md:inline text-gray-700 hover:text-brand-700">{t.nav.login}</Link>
-          <Link href="/(app)/dashboard" className="bg-brand-600 text-white font-semibold px-4 py-2 rounded-lg hover:bg-brand-700">{t.nav.signup}</Link>
+          <Link href="/dashboard" className="hidden md:inline text-gray-700 hover:text-brand-700">{t.nav.login}</Link>
+          <Link href="/dashboard" className="bg-brand-600 text-white font-semibold px-4 py-2 rounded-lg hover:bg-brand-700">{t.nav.signup}</Link>
         </div>
       </div>
     </header>
